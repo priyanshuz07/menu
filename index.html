@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#8c1429">
+  <title>The Wok — Chinese Kitchen &amp; Cocktail Bar by the Sea</title>
+  <meta name="description" content="Explore The Wok by the sea. Spin the dinner table, browse hand-folded dim sum, wok-fired plates and signature cocktails, and plan your visit.">
+  <link rel="icon" href="images/icon.svg">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="fonts/anton.woff2">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="fonts/archivo.woff2">
+  <link rel="preload" as="image" href="images/prawn.webp" fetchpriority="high">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+<a class="skip" href="#table">Skip to dishes</a>
+<header class="nav">
+  <a href="#home" class="logo" aria-label="The Wok home"><img src="images/logo.webp" width="120" height="58" alt="The Wok"></a>
+  <nav id="links" aria-label="Main">
+    <a href="#home" aria-current="location">Home</a><a href="#cocktails">Cocktails</a>
+    <a href="#menu">Menu</a><a href="#kitchen">Kitchen</a>
+    <a class="compact" href="#table">Set your own table</a><button class="compact" data-floor>Book in 3D</button>
+  </nav>
+  <div class="actions">
+    <button class="outline" data-floor>Book in 3D</button>
+    <a class="btn gold" href="#booking">Book a table <b class="arrow">→</b></a>
+    <button id="hamburger" type="button" aria-controls="links" aria-expanded="false" aria-label="Toggle navigation"><i></i><i></i></button>
+  </div>
+</header>
+<main>
+  <section id="home" aria-label="Signature dishes">
+    <div class="hero-copy">
+      <div class="eyebrow"><strong lang="zh">鑊<br>气</strong><span>The Wok · Chinese kitchen by<br> the sea</span></div>
+      <div class="hero-info" aria-live="polite">
+        <div class="count"><span id="dish-num">03</span><span>/ 08</span><i></i><span id="dish-cat">From the wok</span></div>
+        <h1>Kung Pao <em>Prawns</em></h1>
+        <p id="dish-text">Tiger prawns tossed at full flame with dried chillies, cashews and numbing Sichuan pepper.</p>
+        <div class="hero-buy"><span class="price"><i class="food-mark"></i><span id="dish-price">₹895</span></span><button id="view-dish" class="btn white">View the dish →</button></div>
+      </div>
+      <div class="turn"><button class="round" id="prev" aria-label="Previous dish">←</button><div id="dots"></div><button class="round" id="next" aria-label="Next dish">→</button></div>
+      <div class="hint"><i></i>Drag the table · Tap the dish to see what’s inside</div>
+    </div>
+    <div class="linen" id="dinner" role="group" aria-label="Rotate the dinner table">
+      <div class="stroke"></div>
+      <div id="wheel"></div>
+      <svg class="stamp" viewBox="0 0 500 500" aria-hidden="true">
+        <defs><path id="rim" d="M35,250a215,215 0 1,1 430,0a215,215 0 1,1 -430,0"/></defs>
+        <circle cx="250" cy="250" r="249"/><circle cx="250" cy="250" r="180"/>
+        <text><textPath href="#rim" textLength="1345">SEA · FIRE &amp; SMOKE · THE WOK · CHINESE KITCHEN BY THE </textPath></text>
+      </svg>
+    </div>
+    <a class="status" href="#booking"></a>
+  </section>
+  <section id="table">
+    <div class="tray"><div class="linen" id="placed"></div></div>
+    <div class="selection">
+      <h2>Set your own<br> table</h2>
+      <div class="categories" role="group" aria-label="Dish categories"></div>
+      <div id="choices"></div>
+    </div>
+    <aside class="ticket">
+      <div class="ticket-head"><small id="item-count"></small><div><h3>Your table</h3><button id="clear">Clear table</button></div></div>
+      <div id="items"></div>
+      <div class="ticket-foot">
+        <div>Total <output id="total" aria-live="polite">₹0</output></div>
+        <a class="btn gold" href="#booking">Order with my booking <b class="arrow">→</b></a>
+      </div>
+    </aside>
+  </section>
+  <section id="kitchen" class="wrap">
+    <div class="kitchen-panel cinema">
+      <video muted playsinline loop preload="none" data-video="kitchen" aria-hidden="true"></video>
+      <div class="kitchen-text">
+        <div class="eyebrow">The kitchen</div>
+        <h2>Clean flavours, fierce fire,<br><em>honest</em> ingredients</h2>
+        <p>No clutter, no shortcuts. A seasoned wok, a hot flame, and ingredients that speak for themselves.</p>
+        <a href="#menu" class="btn">See the menu &nbsp; →</a>
+        <div class="hint"><em>01</em> Full flame · From the line</div>
+      </div>
+      <button class="round playback" aria-label="Pause kitchen video">Ⅱ</button>
+    </div>
+    <div id="combos"></div>
+  </section>
+  <section id="dining" class="wrap">
+    <div class="eyebrow center">Food &amp; drinks</div>
+    <h2>Dining at The Wok</h2>
+    <p>A concise kitchen menu: honest plates built around clean ingredients and careful fire.</p>
+    <div class="strips"></div>
+  </section>
+  <section id="cocktails" aria-label="Signature cocktails">
+    <div class="pin">
+      <div class="ribbon" aria-hidden="true">
+        <svg viewBox="0 0 1680 120" preserveAspectRatio="none">
+          <path id="wave" d="M-50 55 Q200 45 450 66 T900 60 T1350 56 T1800 60" fill="none" stroke="#581022" stroke-width="66"/>
+          <text><textPath href="#wave" dy="8"></textPath></text>
+        </svg>
+      </div>
+      <h2><span id="typed">Wildly</span><br>Delicious.</h2>
+      <div class="reel"></div>
+      <div class="progress">Scroll → <span><i></i></span><output>01 / 08</output></div>
+    </div>
+  </section>
+  <section id="offers" aria-label="Offers">
+    <div class="banner">
+      <div id="promo" aria-live="polite"></div>
+      <button class="round" aria-label="Previous offer">‹</button>
+      <button class="round" aria-label="Next offer">›</button>
+    </div>
+    <div class="promo-dots" role="group" aria-label="Choose offer"></div>
+  </section>
+  <section id="menu">
+    <div class="pin">
+      <div class="eyebrow center">The menu</div>
+      <h2>Open the <em>book</em></h2>
+      <div id="book"></div>
+      <div class="chapters">
+        <button class="round" aria-label="Previous chapter">←</button>
+        <div role="group" aria-label="Menu chapters"></div>
+        <button class="round" aria-label="Next chapter">→</button>
+      </div>
+    </div>
+  </section>
+  <section id="stations">
+    <div class="outline-text" aria-hidden="true">Fire &amp; Steam ✦ Wok Hei ✦ Dim Sum</div>
+    <div class="cinema wrap">
+      <div class="film steam"><video data-video="steam" muted loop playsinline preload="none" aria-hidden="true"></video></div>
+      <div class="film fire"><video data-video="fire" muted loop playsinline preload="none" aria-hidden="true"></video></div>
+      <div class="station-info">
+        <h2>Two stations.<br><em>One kitchen.</em></h2>
+        <p>Watch both stations fire up from your table.</p>
+        <a href="#booking" class="btn gold">Book a reservation &nbsp; →</a>
+      </div>
+      <div class="venue"><small>Tonight · From 6 pm</small>Pick your seat in 3D<button class="btn white" data-floor>Explore the venue &nbsp; →</button></div>
+      <div class="station-label left"><em>02</em><b>Fire</b>Wok hei at 400°</div>
+      <div class="station-label right"><em>03</em><b>Steam</b>Bamboo, slow &amp; soft</div>
+      <div class="divider"><span>← →</span></div>
+      <input type="range" min="4" max="96" value="50" aria-label="Reveal more fire or steam">
+      <button class="round playback" aria-label="Pause station videos">Ⅱ</button>
+    </div>
+    <div class="outline-text lower" aria-hidden="true">Full flame · Made to order · Full flame</div>
+  </section>
+  <section id="nights">
+    <div class="wrap">
+      <h2><em>At the bar this week</em>Every night has a mood.</h2>
+      <div class="nights-track"></div>
+    </div>
+  </section>
+  <section id="booking" class="wrap">
+    <div class="booking-photo">
+      <img loading="lazy" src="images/terrace.webp" alt="" width="1200" height="620">
+      <div class="eyebrow">Reservations</div>
+      <h2>Book a <em>table.</em></h2>
+      <div class="slip"><div class="eyebrow">Your visit</div><div id="summary"></div></div>
+    </div>
+    <form id="reservation">
+      <fieldset><legend>Pick a date</legend><div class="dates"></div></fieldset>
+      <fieldset><legend>Arrival time</legend><div class="times"></div></fieldset>
+      <fieldset><legend>Where would you like to sit?</legend><div class="zones"></div></fieldset>
+      <div class="guest-row"><strong>Guests</strong><div class="stepper"><button type="button" aria-label="Fewer guests">−</button><output>2</output><button type="button" aria-label="More guests">+</button></div>
+      <button class="text-btn" type="button" data-floor>Book in 3D view ↗</button></div>
+      <div id="preorder"></div>
+      <div class="contact">
+        <label>Your name<input name="guest" required autocomplete="name" maxlength="70" placeholder="Full name"></label>
+        <label>Phone number<input name="phone" type="tel" autocomplete="tel" required maxlength="24" pattern="[+0-9 \(\)\-]{7,24}" placeholder="+91 00000 00000"></label>
+      </div>
+      <button class="btn gold" type="submit">Request my table <b class="arrow">→</b></button>
+      <p role="status" id="form-message"></p>
+    </form>
+  </section>
+</main>
+<footer><a href="#home" class="logo"><img width="120" height="58" loading="lazy" src="images/logo.webp" alt="The Wok"></a><span>Chinese kitchen by the sea</span><a href="#home">Back to top ↑</a></footer>
+<div class="ticker" aria-hidden="true"><div></div></div>
+<dialog id="detail" aria-labelledby="detail-title"></dialog>
+<dialog id="floor" aria-labelledby="floor-title"></dialog>
+<dialog id="receipt" aria-labelledby="receipt-title"></dialog>
+<noscript>Enable JavaScript to spin the table, explore the menu and book a visit.</noscript>
+</body>
+</html>
